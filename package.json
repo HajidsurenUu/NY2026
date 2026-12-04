@@ -1,0 +1,14 @@
+{
+  "name": "NY2026",
+  "version": "1.0.0",
+  "description": "New Year advent calendar for couples — write daily wishes for your partner, reveal one each day.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "private": true,
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
