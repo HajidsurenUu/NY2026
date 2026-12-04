@@ -1,0 +1,20 @@
+# Fly.io deployment config.
+# Before first deploy: change `app` below to a globally-unique name.
+app = "ny2026-advent-calendar"
+primary_region = "nrt"
+
+[env]
+  PORT = "3000"
+  DATA_DIR = "/data"
+
+[mounts]
+  source = "ny2026_data"
+  destination = "/data"
+
+[http_service]
+  internal_port = 3000
+  force_https = true
+  auto_stop_machines = true
+  auto_start_machines = true
+  min_machines_running = 1
+  processes = ["app"]

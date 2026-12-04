@@ -3,7 +3,7 @@ const path = require('path');
 const crypto = require('crypto');
 const { NotFound, Conflict, Forbidden, Unauthorized, BadRequest } = require('./errors');
 
-const DATA_DIR = path.join(__dirname, '..', 'data');
+const DATA_DIR = process.env.DATA_DIR || path.join(__dirname, '..', 'data');
 const DATA_FILE = path.join(DATA_DIR, 'db.json');
 const DAYS_IN_CALENDAR = 31;
 const MAX_WISH_LENGTH = 300;
